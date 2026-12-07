@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#071116"><title>DRAGON WARRIOR X</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="game-shell">
+  <canvas id="game" aria-label="Dragon Warrior X side-scrolling game"></canvas>
+  <div class="vignette"></div>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">✦</span><div><b>DRAGON WARRIOR <i>X</i></b><small>CHRONICLES OF THE SEVEN</small></div></div>
+    <div class="mission"><span class="live-dot"></span><span id="regionLabel">NEXUS FRONTIER</span><strong id="stageLabel">STAGE 01 <em>/ 60</em></strong></div>
+    <button id="soundBtn" class="icon-btn" aria-label="Toggle sound">♫ <span>SOUND</span></button>
+  </header>
+  <section class="hud">
+    <div class="hero-card"><div class="portrait">K</div><div class="hero-info"><strong>KAEL <small>DRAGON WARRIOR</small></strong><div class="health-track"><span id="healthFill"></span></div><div class="health-caption"><span>VITALITY</span><b id="healthText">100 / 100</b></div></div></div>
+    <div class="objective"><small>MISSION OBJECTIVE</small><strong id="objective">Break through the forest perimeter</strong><div class="objective-meta"><span id="kills">0 HOSTILES</span><span class="separator">•</span><span id="shards">◇ 0 / 60 SHARDS</span></div></div>
+    <div class="crystal-count"><span class="crystal-icon">◆</span><div><small>DRAGON CRYSTALS</small><b id="crystals">0 <em>/ 7</em></b></div></div>
+  </section>
+  <div class="boss-bar hidden" id="bossBar"><div class="boss-head"><span>⚠</span><b id="bossName">FOREST GUARDIAN</b><small>THREAT LEVEL: CRITICAL</small></div><div class="boss-track"><i id="bossFill"></i></div></div>
+  <div class="bottom-hud"><div class="ability-row"><span class="ability"><kbd>J</kbd><b>SLASH</b></span><span class="ability"><kbd>K</kbd><b>DRAGONFIRE</b><i class="cooldown" id="fireCooldown"></i></span><span class="ability"><kbd>SHIFT</kbd><b>PHASE DASH</b></span><span class="ability"><kbd>L</kbd><b>GUARD</b></span></div><div class="progress-wrap"><div class="progress-label"><span>SECTOR PROGRESS</span><b id="progressText">12%</b></div><div class="progress-track"><i id="progressFill"></i></div></div><div class="controls-hint">WASD / ARROWS <span>MOVE</span> &nbsp; SPACE <span>JUMP</span></div></div>
+  <div class="toast" id="toast"></div>
+  <div class="overlay" id="overlay">
+    <div class="overlay-backdrop"></div><div class="panel" id="panel">
+      <div class="eyebrow" id="panelEyebrow">A 60-STAGE CINEMATIC ADVENTURE</div>
+      <h1 id="panelTitle">DRAGON<br><span>WARRIOR X</span></h1>
+      <p id="panelText">When Earth and the Dragon World collided, the NEXUS Empire stole the seven crystals. One warrior stands between two worlds and total extinction.</p>
+      <div class="panel-rule"></div><div class="panel-meta" id="panelMeta"><span>3024 A.D.</span><span>•</span><span>THE LAST DRAGON WARRIOR</span></div>
+      <div class="panel-actions" id="panelActions"><button class="primary-btn" id="startBtn">BEGIN JOURNEY <span>→</span></button><button class="secondary-btn" id="continueBtn">CONTINUE CAMPAIGN</button></div>
+      <div class="panel-footer">MOVE <b>A / D</b> &nbsp; JUMP <b>SPACE</b> &nbsp; ATTACK <b>J</b> &nbsp; FIRE <b>K</b></div>
+    </div>
+  </div>
+  <div class="touch-controls" aria-label="Touch controls"><div><button data-key="left">◀</button><button data-key="right">▶</button></div><div><button data-key="attack">⚔</button><button data-key="jump">↑</button><button data-key="fire">✦</button></div></div>
+</main>
+<script src="game.js"></script>
+</body></html>
